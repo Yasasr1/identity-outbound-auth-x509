@@ -72,7 +72,7 @@ public class X509CertificateServlet extends HttpServlet {
         String commonAuthURL;
         try {
             commonAuthURL = ServiceURLBuilder.create().addPath(X509CertificateConstants.COMMON_AUTH).build()
-                    .getAbsoluteInternalURL();
+                    .getAbsolutePublicURL();
         } catch (URLBuilderException e) {
             throw new RuntimeException("Error occurred while building URL.", e);
         }

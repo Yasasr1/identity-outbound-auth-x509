@@ -115,7 +115,7 @@ public class X509CertificateAuthenticator extends AbstractApplicationAuthenticat
                 String errorPageUrl;
                 try {
                     errorPageUrl = ServiceURLBuilder.create().addPath(X509CertificateConstants.ERROR_PAGE).build()
-                            .getAbsoluteInternalURL();
+                            .getAbsolutePublicURL();
                 } catch (URLBuilderException e) {
                     throw new RuntimeException("Error occurred while building URL.", e);
                 }
